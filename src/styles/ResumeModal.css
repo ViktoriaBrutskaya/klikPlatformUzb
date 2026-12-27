@@ -1,0 +1,122 @@
+#modalWindow {
+    position: fixed;
+    top: 23%;
+    left: 32.5%;
+    z-index: 100;
+    background-color: #01524B;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 35%;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 1050px) {
+    #modalWindow {
+        width: 55%;
+        left: 22.5%;
+    }
+}
+
+@media (max-width: 800px) {
+    #modalWindow {
+        width: 70%;
+        left: 15%;
+    }
+}
+
+@media (max-width: 440px) {
+    #modalWindow {
+        width: 90%;
+        left: 5%;
+        top: 15%;
+    }
+}
+
+#modalWindow > textarea {
+    width: 100%;
+    height: 300px;
+    background-color: #FDFFF0;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: "Manrope Regular";
+    font-size: 15px;
+}
+
+@media (max-width: 1050px) {
+    #modalWindow > textarea {
+        height: 450px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 440px) {
+    #modalWindow > textarea {
+        height: 400px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    #modalWindow > textarea {
+        font-size: 18px;
+    }
+}
+
+#buttonFirstRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#buttonFirstRow > button {
+    background-color: #FFBEE4;
+    border: none;
+    border-radius: 30px;
+    font-family: "AV Fontimer Medium";
+    font-size: 16px;
+    width: 100px;
+    padding-block: 6px;
+    padding-top: 8px;
+    cursor: pointer;
+    box-shadow: 0px 4px 4px black;
+}
+
+@media (max-width: 1050px) {
+    #buttonFirstRow > button {
+        font-size: 20px;
+        width: 120px;
+    }
+}
+
+@media (max-width: 440px) {
+    #buttonFirstRow > button {
+        font-size: 18px;
+    }
+}
+
+#buttonFirstRow > #deleteButton {
+    background-color: #7d2f47;
+    color: #FAFFDB;
+}
+
+#modalWindow > button {
+    background: none;
+    border: none;
+    color: #FAFFDB;
+    text-decoration: underline;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 1050px) {
+    #modalWindow > button {
+        font-size: 20px;
+    }
+}

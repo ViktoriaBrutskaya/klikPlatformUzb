@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "AV Fontimer Bold";
+  src: url("./fonts/AVFontimer-Bold.ttf");
+}
+
+@font-face {
+  font-family: "AV Fontimer SemiBold";
+  src: url("./fonts/AVFontimer-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: "AV Fontimer Regular";
+  src: url("./fonts/AVFontimer-Regular.ttf");
+}
+
+@font-face {
+  font-family: "AV Fontimer Medium";
+  src: url("./fonts/AVFontimer-Medium.ttf");
+}
+
+@font-face {
+  font-family: "Manrope Bold";
+  src: url("./fonts/Manrope-Bold.ttf");
+}
+
+@font-face {
+  font-family: "Manrope SemiBold";
+  src: url("./fonts/Manrope-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: "Manrope Regular";
+  src: url("./fonts/Manrope-Regular.ttf");
+}
+
+html {
+  font-family: "AV Fontimer Regular";
+  background-color: #FDFFF0;
+}

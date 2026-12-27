@@ -1,0 +1,339 @@
+#clientTableHeader, #clientsTable > table {
+    width: 100vw;
+    padding-inline: 30px;
+    box-sizing: border-box;
+    border-collapse: separate;
+    border-spacing: 10px 10px;
+}
+
+@media (max-width: 950px) {
+    #clientTableHeader, #clientsTable > table {
+        padding-inline: 2px;
+        border-spacing: 10px 8px;
+    }
+}
+
+@media (max-width: 855px) {
+    #clientTableHeader, #clientsTable > table {
+        padding-inline: 10px;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientTableHeader, #clientsTable > table {
+        width: 100%;
+        padding-inline: 20px;
+        border-spacing: 0px 5px;
+        box-sizing: border-box;
+    }
+}
+
+#clientTableHeader {
+    margin-top: 10px;
+}
+
+@media (max-width: 440px) {
+    #clientTableHeader tr {
+        display: grid;
+        grid-template-columns: 1fr 65px 65px 65px;
+        gap: 6px;
+        box-sizing: border-box;
+    }
+}
+
+th {
+    background-color: #FFBEE4;
+    border-radius: 10px;
+    font-size: 18px;
+    font-family: "AV Fontimer Bold";
+    padding-block: 8px;
+    padding-top: 10px;
+}
+
+@media (max-width: 800px) {
+    th {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 440px) {
+    th {
+        font-size: 15px;
+    }
+}
+
+#clientsTable {
+    max-height: 55svh;
+    min-height: 55svh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+}
+
+@media (max-width: 1050px) {
+    #clientsTable {
+        max-height: 68svh;
+        min-height: 68svh;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientsTable {
+        max-height: 58svh;
+        min-height: 58svh;
+    }
+}
+
+@media (max-width: 400px) {
+    #clientsTable {
+        max-height: 50svh;
+        min-height: 50svh;
+    }
+}
+
+.tdName {
+    width: 40%;
+    text-align: left;
+    padding-inline: 20px;
+}
+
+@media (max-width: 800px) {
+    .tdName {
+        width: 45%;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientTableHeader .tdName {
+        grid-column: 1 / 5;
+        width: auto;
+        box-sizing: border-box;
+        padding-inline: 10px;
+    }
+}
+
+.tdGroup {
+    width: 15%;
+    text-align: center;
+}
+
+@media (max-width: 950px) {
+    .tdGroup {
+        width: 20%;
+        text-align: center;
+    }
+}
+
+.tdResume, .tdStatus, .tdReview {
+    width: 10%;
+    text-align: center;
+}
+
+@media (max-width: 950px) {
+    .tdResume, .tdStatus, .tdReview {
+        width: 12%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientTableHeader .tdGroup {
+        grid-column: 1;
+        width: 100%;
+        text-align: left;
+        padding-inline: 10px;
+        box-sizing: border-box;
+        background-color: #ffbee47f;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientTableHeader .tdResume {
+        grid-column: 2;
+        width: 100%;
+        background-color: #ffbee47f;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientTableHeader .tdStatus {
+        grid-column: 3;
+        width: 100%;
+        background-color: #ffbee47f;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientTableHeader .tdReview {
+        grid-column: 4;
+        width: 100%;
+        background-color: #ffbee47f;
+        box-sizing: border-box;
+    }
+}
+
+.tdEmpty {
+    background: none;
+}
+
+@media (max-width: 800px) {
+    .tdEmpty {
+        display: none;
+    }
+}
+
+#clientsTable tbody tr {
+    background-color: #e2ef7e58;
+    cursor: pointer;
+}
+
+@media (max-width: 440px) {
+    #clientsTable tbody tr {
+        display: grid;
+        grid-template-columns: 1fr 65px 65px 65px;
+        gap: 0px 6px;
+        margin-bottom: 8px;
+        border-radius: 10px;
+        align-items: center;
+    }
+}
+
+#clientsTable tbody td {
+    box-shadow:  #e2ef7e58 -10px 0px 0;
+    padding-top: 6px;
+    font-size: 18px;
+    font-family: "AV Fontimer Regular";
+    vertical-align: middle;
+}
+
+@media (max-width: 800px) {
+    #clientsTable tbody td {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientsTable tbody td {
+        box-shadow: none;
+    }
+}
+
+#clientsTable tbody .tdName {
+    background-color: #E2EF7E;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+@media (max-width: 440px) {
+    #clientsTable tbody .tdName {
+        grid-column: 1 / 5;
+        grid-row: 1;
+        width: auto;
+        padding: 4px 10px;
+        padding-top: 6px;
+        border-radius: 10px 10px 0 0;
+        box-shadow: none;
+    }
+}
+
+#clientsTable tbody .tdGroup {
+    box-shadow:  #e2ef7e80 -15px 0px 0;
+    opacity: 70%;
+}
+
+@media (max-width: 440px) {
+    #clientsTable tbody .tdGroup {
+        box-shadow: none;
+        padding-inline: 10px;
+        box-sizing: border-box;
+        width: 100%;
+        text-align: left;
+        padding-bottom: 5px;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientsTable tbody .tdResume {
+        grid-column: 2;
+        grid-row: 2;
+        width: auto;
+        text-align: center;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientsTable tbody .tdStatus {
+        grid-column: 3;
+        grid-row: 2;
+        width: auto;
+        text-align: center;
+    }
+}
+
+@media (max-width: 440px) {
+    #clientsTable tbody .tdReview {
+        grid-column: 4;
+        grid-row: 2;
+        width: auto;
+        text-align: center;
+    }
+}
+
+#clientsTable tbody .tdEmptyWithouGroup {
+    box-shadow:  #e2ef7e80 -15px 0px 0;
+    opacity: 70%;
+}
+
+@media (max-width: 800px) {
+    #clientsTable tbody .tdEmptyWithouGroup {
+        display: none;
+    }
+}
+
+#clientsTable tbody td:last-child {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+#clientsTable tbody td img {
+    width: 16%;
+}
+
+@media (max-width: 1050px) {
+    #clientsTable tbody td img {
+        width: 25%;
+    }
+}
+
+@media (max-width: 950px) {
+    #clientsTable tbody td img {
+        width: 18%;
+    }
+}
+
+@media (max-width: 855px) {
+    #clientsTable tbody td img {
+        width: 20%;
+    }
+}
+
+@media (max-width: 800px) {
+    #clientsTable tbody td img {
+        width: 20px;
+    }
+}
+
+#notFound {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    text-align: center;
+    font-family: "AV Fontimer SemiBold";
+    font-size: 16px;
+    position: absolute;
+    box-sizing: border-box;
+    padding-top: 50px;
+}

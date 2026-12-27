@@ -1,0 +1,131 @@
+
+#modulesList {
+    height: 80svh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 100%;
+    margin-top: 50px;
+}
+
+@media (max-width: 1024px) {
+    #modulesList {
+        margin-top: 30px;
+    }
+}
+
+#modulesList p {
+    background-color: #E2F07E;
+    color: #01524B;
+    margin-block: 15px;
+    font-family: "Manrope Bold";
+    font-size: 20px;
+    width: 770px;
+    text-align: center;
+    border-radius: 50px;
+    padding-block: 12px;
+    padding-inline: 15px;
+    cursor: pointer;
+    white-space: nowrap; 
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 1024px) {
+    #modulesList p {
+        width: 600px;
+    }
+}
+
+@media (max-width: 950px) {
+    #modulesList p {
+        width: 500px;
+    }
+}
+
+@media (max-width: 855px) {
+    #modulesList p {
+        width: 400px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 440px) {
+    #modulesList p {
+        width: 310px;
+        font-size: 16px;
+    }
+}
+
+#lessonsList {
+    flex-direction: column;
+    align-items: center;
+    height: 80svh;
+    width: 100%;
+    margin-top: 30px;
+    overflow-y: auto;
+}
+
+.hidden {
+    display: none;
+}
+
+.visible {
+    display: flex;
+}
+
+#lessonsList h2 {
+    font-family: "Manrope Bold";
+    margin: 0;
+    margin-bottom: 10px;
+    text-align: center;
+    max-width: 80%;
+}
+
+@media (max-width: 440px) {
+    #lessonsList h2 {
+        font-size: 18px;
+    }
+}
+
+#lessonsList p {
+    background-color: #E2F07E;
+    color: #01524B;
+    margin-block: 10px;
+    font-family: "Manrope Bold";
+    font-size: 20px;
+    width: 770px;
+    text-align: center;
+    border-radius: 50px;
+    padding-block: 12px;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+    #lessonsList p {
+        width: 600px;
+    }
+}
+
+@media (max-width: 950px) {
+    #lessonsList p {
+        width: 500px;
+    }
+}
+
+@media (max-width: 855px) {
+    #lessonsList p {
+        width: 400px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 440px) {
+    #lessonsList p {
+        width: 310px;
+        font-size: 16px;
+        margin-block: 6px;
+    }
+}

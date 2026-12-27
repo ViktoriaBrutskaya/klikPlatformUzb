@@ -1,0 +1,229 @@
+#modulesPage {
+    display: flex;
+    flex-direction: row;
+}
+
+#sidePanel {
+    width: 40%;
+    height: 90svh;
+    background-color: #e3f07e71;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 100%;
+    transition: transform 0.3s ease-in-out, opacity 0.2s ease-in-out;
+}
+
+@media (max-width: 1024px) {
+    #sidePanel {
+        width: 60%;
+        height: 100svh;
+    }
+}
+
+@media (max-width: 440px) {
+    #sidePanel {
+        display: none;
+        width: 100%;
+        height: 95svh;
+        position: fixed;
+        z-index: 4;
+        background-color: #e3f07e;
+    }
+}
+
+@media (max-height: 660px) {
+    #sidePanel {
+        width: 60%;
+        height: 88svh;
+    }
+}
+
+#closedSidePanel {
+    width: 5%;
+    height: 90svh;
+    background-color: #e3f07e71;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    opacity: 0%;
+    transition: opacity 0.2s ease-in-out;
+}
+
+
+@media (max-width: 1024px) {
+    #closedSidePanel {
+        width: 8%;
+        height: 95svh;
+    }
+}
+
+@media (max-width: 440px) {
+    #closedSidePanel {
+        width: 17%;
+        display: flex;
+        opacity: 100%;
+    }
+}
+
+
+
+#sidePanel #sidePanelHeader {
+    width: 100%;
+    text-align: right;
+}
+
+#sidePanel #sidePanelHeader button {
+    background: none;
+    border: none;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    margin-right: 1%;
+}
+
+#sidePanel #sidePanelHeader img {
+    height: 40px;
+}
+
+#closedSidePanel #sidePanelHeader button {
+    background: none;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+
+.categorySelects {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.categorySelect {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    margin-block: 5px;
+}
+
+.categorySelect .categorySelectButton {
+    background-color: #01524B;
+    border-radius: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 20px;
+    padding-block: 3px;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin-bottom: 10px;
+
+}
+
+.categorySelect .categorySelectButton button {
+    background: none;
+    border: none;
+    font-family: "Manrope Bold";
+    font-size: 16px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.categorySelect .categorySelectButton img {
+    height: 30%;
+}
+
+.categorySelect .subcategorySelectButton {
+    width: 90%;
+    display: none;
+    align-items: end;
+    flex-direction: column;
+    margin: 0;
+}
+
+.categorySelect .subcategorySelectButton li {
+    list-style: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.categorySelect .subcategorySelectButton div {
+    background-color: #1E847C;
+    width: 100%;
+    border-radius: 50px;
+    padding-inline: 20px;
+    padding-block: 3px;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.categorySelect .subcategorySelectButton button {
+    background: none;
+    border: none;
+    font-family: "Manrope SemiBold";
+    font-size: 16px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.categorySelect .subcategorySelectButton img {
+    height: 30%;
+}
+
+.categorySelect .subcategorySelectButton .modulesSelect {
+    display: none;
+    flex-direction: column;
+    /* margin-top: -10px; */
+    align-items: end;
+}
+
+.modulesSelect li {
+    max-width: 280px;
+    border-radius: 50px;
+    padding-inline: 20px;
+    padding-block: 6px;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-family: "Manrope Regular";
+    color: #FFFFFF;
+    white-space: nowrap; 
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media (max-width: 1024px) {
+    .modulesSelect li {
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 855px) {
+    .modulesSelect li {
+        max-width: 200px;
+    }
+}
+
+@media (max-width: 440px) {
+    .modulesSelect li {
+        max-width: 300px;
+    }
+}
+
+
+.categorySelect .categorySelectButton img,
+.categorySelect .subcategorySelectButton img {
+    transition: transform 0.5s ease;
+}

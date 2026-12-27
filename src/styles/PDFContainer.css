@@ -1,0 +1,179 @@
+#PDFPage {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#PDFContainer {
+    margin-top: 15px;
+    width: 100%;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#pdfWrapper {
+    width: 100%;
+    height: 61%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1c1a1c16;
+    border: #D5F4FF solid 5px;
+    border-top: none;
+    box-sizing: border-box;
+    margin-top: -1.1%;
+    z-index: 1;
+}
+
+@media (max-width: 1024px) {
+    #pdfWrapper {
+        margin-top: -2%;
+    }
+}
+
+
+@media (max-width: 440px) {
+    #pdfWrapper {
+        height: 50%;
+        margin-top: -3.8%;
+    }
+}
+
+#PDFPage #lesson {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #D5F4FF;
+    border-radius: 15px;
+    padding: 0;
+    padding-block: 12px;
+    padding-inline: 50px;
+    box-sizing: border-box;
+    z-index: 2;
+}
+
+@media (max-width: 440px) {
+    #PDFPage #lesson {
+        padding-block: 8px;
+        padding-inline: 25px;
+    }
+}
+
+#PDFPage #lesson p {
+    margin: 0;
+    font-family: "Manrope Bold";
+    font-size: 20px;
+}
+
+@media (max-width: 440px) {
+    #PDFPage #lesson p {
+        font-size: 16px;
+    }
+}
+
+
+#PDFPage #lesson a {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 80%;
+    cursor: pointer;
+}
+
+#ModalPDFContainer {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 3;
+    position: fixed;
+    height: 130%;
+    margin-top: -25%;
+    width: 55%;
+}
+
+@media (max-width: 1280px) {
+    #ModalPDFContainer {
+        margin-top: -27%;
+    }
+}
+
+@media (max-width: 1024px) {
+    #ModalPDFContainer {
+        height: 110%;
+        margin-top: -45%;
+    }
+}
+
+@media (max-width: 855px) {
+    #ModalPDFContainer {
+        width: 61%;
+    }
+}
+
+@media (max-width: 440px) {
+    #ModalPDFContainer {
+        height: 150%;
+        margin-top: -100%;
+        margin-right: 15%;
+        width: 95%;
+    }
+}
+
+@media (max-height: 660px) {
+    #ModalPDFContainer {
+        margin-top: -40%;
+        height: 140%;
+    }
+}
+
+.react-pdf__Page__canvas {
+    margin-top: 5px;
+}
+
+@media (max-width: 950px) {
+   .react-pdf__Page__canvas {
+        height: auto !important;
+        width: 110% !important;
+        margin-left: -5%;
+   }
+}
+
+@media (max-width: 855px) {
+   .react-pdf__Page__canvas {
+        height: auto !important;
+        width: 110% !important;
+        margin-left: -5%;
+   }
+}
+
+
+
+@media (max-width: 440px) {
+   .react-pdf__Page__canvas {
+        height: auto !important;
+        width: 120% !important;
+        margin-left: -10%;
+   }
+}
+
+#ModalPDFContainer #pdfWrapper {
+    background-color: #1C1A1C;
+    box-shadow: 5px 5px 10px #1C1A1C;
+}
+
+#ModalPDFContainer #lesson {
+    box-shadow: 5px 0px 10px #1C1A1C;
+}
+

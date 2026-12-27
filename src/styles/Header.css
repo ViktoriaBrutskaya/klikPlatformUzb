@@ -1,0 +1,248 @@
+header {
+    background-color: #01524B;
+    padding: 15px;
+    padding-inline: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "AV Fontimer Medium";
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+@media (max-width: 950px) {
+    header {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 855px) {
+    header {
+        padding: 8px;
+        padding-inline: 20px;
+    }
+}
+
+@media (max-width: 440px) {
+    header {
+        padding-inline: 20px;
+    }
+}
+
+header img {
+    width: 130px;
+    height:42px;
+}
+
+@media (max-width: 800px) {
+    header img {
+        width: 83px;
+        height: 35px;
+    }
+}
+
+
+header nav {
+    width: 52%;
+    background-color: #1B645A;
+    border-radius: 40px;
+}
+
+@media (max-width: 1280px) {
+    header nav {
+        width: 60%;
+    }
+}
+
+@media (max-width: 1100px) {
+    header nav {
+        width: 80%;
+    }
+}
+
+@media (max-width: 950px) {
+    header nav {
+        width: 70%;
+    }
+}
+
+@media (max-width: 855px) {
+    header nav {
+        width: 78%;
+    }
+}
+
+@media (max-width: 800px) {
+    header nav {
+        width: 72%;
+    }
+}
+
+@media (max-width: 650px) {
+    header nav {
+        width: 78%;
+    }
+}
+
+@media (max-width: 440px) {
+    header nav {
+        width: 12%;
+        background-color: transparent;
+    }
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: space-around;
+    font-size: 20px;
+    color: #FAFFDB;
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 800px) {
+    header nav ul {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 440px) {
+    header nav ul {
+        display: none;
+    }
+}
+
+header nav li {
+    padding-block: 10px;
+    padding-top: 12px;
+    padding-inline: 4.3%;
+    border-radius: 40px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+@media (max-width: 1380px) {
+    header nav li {
+        padding-inline: 3.8%;
+    }
+}
+
+@media (max-width: 1280px) {
+    header nav li {
+        padding-inline: 4%;
+    }
+}
+
+
+@media (max-width: 1100px) {
+    header nav li{
+        padding-inline: 4.2%;
+    }
+}
+
+@media (max-width: 900px) {
+    header nav li{
+        padding-inline: 3%;
+    }
+}
+
+@media (max-width: 855px) {
+    header nav li{
+        padding-inline: 3%;
+        padding-block: 6px;
+        padding-top: 8px;
+    }
+}
+
+@media (max-width: 800px) {
+    header nav li{
+        padding-inline: 2.7%;
+        padding-block: 6px;
+        padding-top: 8px;
+    }
+}
+
+@media (max-width: 650px) {
+    header nav li{
+        padding-inline: 1.7%;
+        padding-block: 6px;
+        padding-top: 8px;
+    }
+}
+
+header nav .active {
+    background-color: #EE6C4D;
+}
+
+header nav li:hover {
+    color: #E2F07E
+}
+
+header #menuButton {
+     display: none;
+}
+
+header #menuButton hr {
+    color: #FAFFDB;
+    height: 1px;
+    background-color: #FAFFDB;
+    transition: 0.4s;
+}
+
+.change #line1 {
+  transform: translate(0, 10px) rotate(-45deg);
+}
+
+.change #line2 {opacity: 0;}
+
+.change #line3 {
+  transform: translate(0, -11px) rotate(45deg);
+}
+
+@media (max-width: 440px) {
+    header #menuButton {
+        display: block;
+    }
+}
+
+#menu {
+    position: absolute;
+    list-style: none;
+    width: 33%;
+    background-color: #01524B;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    margin-top: -1%;
+    padding: 0;
+    right: 0;
+    left: auto;
+    z-index: 5;
+    border-radius: 0 0 10px 10px;
+}
+
+#menu li {
+    margin: 0;
+    padding: 0;
+    padding-block: 7px;
+    width: 90%;
+    font-size: 20px;
+    color: #FAFFDB;
+    font-family: "AV Fontimer Medium";
+    border-bottom: #FAFFDB solid 1px;
+    text-align: center;
+}
+
+#menu li:last-child {
+    border-bottom: none;
+}
+
+#menu .active {
+    color: #EE6C4D
+}

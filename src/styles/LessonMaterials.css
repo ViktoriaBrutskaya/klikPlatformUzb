@@ -1,0 +1,87 @@
+.hidden {
+    display: none;
+}
+
+.visible {
+    display: flex;
+}
+
+#lessonsMaterial {
+    flex-direction: column;
+    align-items: center;
+    height: 100svh;
+    width: 100%;
+    margin-top: 30px;
+}
+
+@media (max-width: 440px) {
+    #lessonsMaterial {
+        width: 85%;
+    }
+}
+
+#lessonsMaterial h2 {
+    font-family: "Manrope Bold";
+    margin: 0;
+    text-align: center;
+    max-width: 80%;
+}
+
+@media (max-width: 440px) {
+    #lessonsMaterial h2 {
+        font-size: 18px;
+    }
+}
+
+#lessonsMaterial #materials {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #D5F4FF;
+    border-radius: 15px;
+    padding: 0;
+    padding-block: 12px;
+    padding-inline: 50px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 440px) {
+    #lessonsMaterial #materials {
+        padding-block: 8px;
+        padding-inline: 25px;
+    }
+}
+
+#lessonsMaterial p {
+    margin: 0;
+    font-family: "Manrope Bold";
+    font-size: 20px;
+}
+
+@media (max-width: 440px) {
+    #lessonsMaterial p {
+        font-size: 16px;
+    }
+}
+
+
+#lessonsMaterial a {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 80%;
+}
+
+#lessonsMaterial img {
+    height: 25px;
+}
+
+@media (max-width: 440px) {
+    #lessonsMaterial img {
+        height: 20px;
+    }
+}
+

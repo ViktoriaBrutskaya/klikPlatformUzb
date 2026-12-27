@@ -1,0 +1,414 @@
+#filters {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding-inline: 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 950px) {
+    #filters {
+        padding-inline: 12px;
+    }
+}
+
+@media (max-width: 855px) {
+    #filters {
+        padding-inline: 20px;
+    }
+}
+
+@media (max-width: 800px) {
+    #filters {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-rows: auto auto;
+        align-items: start;
+        padding-inline: 20px;
+        row-gap: 10px;
+    }
+}
+
+#filters nav {
+    width: fit-content;
+    background-color: #FAFFDB;
+    border-radius: 40px;
+    border: #01524B solid 2px;
+    font-family: "AV Fontimer Regular";
+}
+
+@media (max-width: 800px) {
+    #filters nav {
+        grid-column: 1;
+        grid-row: 1;
+    }
+}
+
+#filters nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: space-around;
+    font-size: 20px;
+    color: #01524B;
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 970px) {
+    #filters nav ul {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 440px) {
+    #filters nav ul {
+        font-size: 16px;
+    }
+}
+
+#filters nav li {
+    padding-block: 6px;
+    padding-top: 8px;
+    padding-inline: 17px;
+    border-radius: 40px;
+    transition-property: background-color, color, outline;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    cursor: pointer;
+}
+
+@media (max-width: 970px) {
+    #filters nav li {
+        padding-block: 4px;
+        padding-top: 6px;
+        padding-inline: 15px;
+    }
+}
+
+@media (max-width: 440px) {
+    #filters nav li {
+        padding-block: 3px;
+        padding-top: 4px;
+        padding-inline: 10px;
+    }
+}
+
+#filters nav .activeFilter {
+    background-color: #EE6C4D;
+    outline: #EE6C4D solid 3px;
+    outline-offset: -0.3px;
+    color: #FFFFFF
+}
+
+#filters #selects {
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+@media (max-width: 800px) {
+    #filters #selects {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 440px) {
+    #filters #selects {
+        flex-direction: column;
+    }
+}
+
+#filters .customSelect .selectInput {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #E2F07E;
+    border-radius: 20px;
+    border: #01524B solid 2px;
+    width: 165px;
+    padding-block: 4px;
+    padding-inline: 15px;
+    box-sizing: border-box;
+    position: relative;
+    cursor: pointer;
+}
+
+#filters .customSelect:first-child {
+        z-index: 5;
+}
+
+#filters .customSelect:last-child {
+    z-index: 3;
+}
+
+#filters .customSelect .selectInput {
+    z-index: 2;
+}
+
+@media (max-width: 800px) {
+    #filters .customSelect .selectInput {
+        width: 150px;
+        /* padding-block: 3px;
+        padding-inline: 14px; */
+        padding: 4px 14px 3px 14px;
+    }
+}
+
+@media (max-width: 440px) {
+    #filters .customSelect .selectInput {
+        width: 150px;
+        /* padding-block: 2px;
+        padding-inline: 14px;
+        padding-top: 4px; */
+        padding: 4px 14px 2px 14px;
+    }
+}
+
+#filters .customSelect .selectInput button {
+    background: none;
+    border: none;
+    color: #01524B;
+    font-family: "AV Fontimer Regular";
+    font-size: 17.5px;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    #filters .customSelect .selectInput button {
+        font-size: 16px;
+    }
+}
+
+#filters .customSelect .selectInput img {
+    width: 11%;
+    padding: 0;
+    margin: 0;
+}
+
+#filters .customSelect .selectMenu {
+    width: 165px;
+    max-height: 200px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    box-sizing: border-box;
+    display: none;
+    list-style-type: none;
+    margin: 0;
+    padding: 22px 7px 7px 15px;
+    background-color: #FAFFDB;
+    border: #01524B solid 2px;
+    border-top: none;
+    border-radius: 0px 0px 20px 20px;
+    position: relative;
+    z-index: 1;
+    margin-top: -15px;
+    position: absolute;
+}
+
+
+@media (max-width: 800px) {
+    #filters .customSelect .selectMenu {
+        width: 150px;
+    }
+}
+
+@media (max-width: 440px) {
+    #filters .customSelect .selectMenu {
+        width: 150px;
+    }
+}
+
+#filters .customSelect .show {
+    display: block;
+}
+
+#filters .customSelect .selectMenu li {
+    color: #01524B;
+    font-family: "AV Fontimer Regular";
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+}
+
+#filters .customSelect .selectMenu li:not(:last-child) { 
+   margin-bottom: 6px;  
+}
+
+#filters .customSelect .selectMenu li:hover {
+    color: #EE6C4D;
+}
+
+#filters #checkboxes {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+@media (max-width: 800px) {
+    #filters #checkboxes {
+        grid-column: 2;
+        grid-row: 1;
+    }
+}
+
+
+#filters #checkboxes div {
+    display: flex;
+    align-items: center;
+}
+
+#filters #checkboxes input {
+    appearance: none;
+    height: 16px;
+    width: 16px;
+    margin: 0;
+    padding: 0;
+    margin-inline: 5px;
+    background-color: #FDFFF0;
+    border: 2px solid #1C1A1C;
+    border-radius: 3px;
+}
+
+#filters #checkboxes input:checked {
+    background-color: #EE6C4D;
+}
+
+#filters #checkboxes label {
+    font-size: 16px;
+    padding-top: 3px;
+    font-family: "AV Fontimer Medium"
+}
+
+@media (max-width: 855px) {
+    #filters #checkboxes label {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 440px) {
+    #filters #checkboxes label {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 385px) {
+    #filters #checkboxes label {
+        font-size: 11px;
+    }
+}
+
+#filters #dateFilter {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: center;
+}
+
+@media (max-width: 800px) {
+    #filters #dateFilter {
+        grid-column: 1 / 3;
+        grid-row: 2;
+
+        width: 100%;
+        justify-content: center;
+        align-items: end;
+    }
+}
+
+#filters #dateFilter button {
+    background: none;
+    border: none;
+    text-decoration: underline;
+    font-family: "AV Fontimer Medium";
+    font-size: 14px;
+    cursor: pointer;
+    color: #1C1A1C;
+}
+
+#filters #dateFilter #filterButton {
+    margin-bottom: 6.5%;
+}
+
+@media (max-width: 800px) {
+    #filters #dateFilter #filterButton {
+        margin-bottom: 3.8%;
+    }
+}
+
+@media (max-width: 440px) {
+    #filters #dateFilter #filterButton {
+        margin-bottom: 6.5%;
+    }
+}
+
+#filters #dateFilter #resetFilterButton {
+    margin-top: 2%;
+    color: #5D2334;
+    margin-left: 30%;
+}
+
+
+#filters #dateFilter #dateInputs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#filters #dateFilter #dateInputs > div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#filters #dateFilter #dateInputs label {
+    font-family: "AV Fontimer Medium";
+    font-size: 16px;
+}
+
+@media (max-width: 440px) {
+    #filters #dateFilter #dateInputs label {
+        font-size: 14px;
+    }
+}
+
+#filters #dateFilter #dateInputs > label {
+    margin-left: 30%;
+}
+
+#filters #dateFilter #dateInputs input {
+    border-radius: 20px;
+    border: 1px solid #1C1A1C;
+    margin-inline: 10px;
+    padding-block: 3px;
+    padding-inline: 8px;
+    background-color: #FAFFDB;
+    margin-top: 4px;
+    font-family: "AV Fontimer Medium";
+    font-size: 16px;
+}
+
+@media (max-width: 970px) {
+    #filters #dateFilter #dateInputs input {
+        margin-inline: 5px;
+        padding-block: 3px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 440px) {
+    #filters #dateFilter #dateInputs input {
+        margin-inline: 2px;
+        padding-block: 2px;
+        font-size: 12px;
+        width: 40%;
+    }
+}

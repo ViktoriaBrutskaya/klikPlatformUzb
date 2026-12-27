@@ -1,0 +1,282 @@
+#root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+#loginBg {
+    background-color: #D5F4FF;
+    width: 100vw;
+    height: 100svh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    font-family: "AV Fontimer Bold";
+}
+
+#loginBg form {
+    /* margin-top: -5px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#loginBg #loginHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5%;
+}
+
+#loginHeader img {
+    width: 200px;
+}
+
+#loginHeader p {
+    font-size: 40px;
+    /* font-family: "AV Fontimer"; */
+    color: #01524B;
+    margin: 35px;
+    margin-top: 39px;
+}
+
+#loginBg label{
+    font-size: 20px;
+    /* font-family: "AV Fontimer"; */
+    color: #01524B;
+}
+
+#loginBg input {
+    font-size: 18px;
+    border-radius: 30px;
+    background-color: #FCFFED;
+    border: #EE6C4D solid 3px;
+    height: 50px;
+    width: 130%;
+    margin-top: 10px;
+    padding-top: 4px;
+    padding-inline: 15px;
+    box-sizing: border-box;
+    font-family: "AV Fontimer Bold";
+    color: #01524B;
+}
+
+#loginBg button {
+    font-size: 21px;
+    background-color: #EE6C4D;
+    color: #FAFFDB;
+    border: none;
+    border-radius: 30px;
+    padding: 3%;
+    padding-top: 10px;
+    padding-inline: 12%;
+    margin: 8px;
+    box-shadow: 2px 4px 6px #00000047;
+    font-family: "AV Fontimer Bold";
+    transition: background-color 0.3s ease;
+}
+
+#loginBg button:hover {
+    background-color: #dd441d
+}
+
+#loginBg #loginFooter {
+    width: inherit;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    bottom: 0;
+    position: fixed;
+}
+
+#loginFooter #tag {
+    /* width: 60px; */
+    height: 50px;
+    margin-right: 120px;
+}
+
+#loginForm #errorText {
+    margin: 5px;
+    font-size: 14px;
+    color: #5D2334
+}
+
+
+/*декорашки*/
+.decorations {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.decorations img {
+    position: absolute;
+    object-fit: contain;
+}
+
+.decor-top-left {
+    top: 100px;
+    left: -150px;
+    width: 400px; 
+    display: block;
+}
+
+.decor-top-right {
+    top: -50px;
+    right: 0;
+    width: 400px;
+    display: block;
+}
+
+.decor-tablet-top-left {
+    top: 0;
+    left: 0;
+    width: 130px;
+    display: none;
+}
+
+.decor-bottom-left {
+    bottom: 0;
+    left: 0;
+    width: 180px;
+    display: block;
+}
+
+.decor-bottom-right {
+    bottom: 70px;
+    right: 130px;
+    width: 120px;
+    display: block;
+}
+
+.decor-tablet-bottom {
+    bottom: -10px;
+    left: 75%;
+    transform: translateX(-50%);
+    width: 150px;
+    display: none;
+}
+
+.decor-phone-bottom {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    display: none;
+}
+
+#loginBg form,
+#loginBg #loginHeader {
+    z-index: 2;
+    position: relative;
+}
+
+/*планшет*/
+@media (max-width: 980px) and (min-width: 600px) {
+    
+    .decor-top-left {
+        display: none;
+    }
+    
+    .decor-tablet-top-left {
+        top:150px;
+        left:50px;
+        display: block;
+        width: 80px;
+    }
+    
+    .decor-bottom-left,
+    .decor-bottom-right {
+        display: none;
+    }
+    
+    .decor-tablet-bottom {
+        display: block;
+        width: 300px;
+    }
+    
+    .decor-top-right {
+        top: 0;
+        right: 0;
+        width: 300px;
+    }
+
+    #loginHeader{
+        padding-top: 150px;
+    }
+    
+    #loginHeader p {
+        font-size: 32px;
+    }
+    
+    #loginBg input {
+        width: 250px;
+    }
+}
+
+
+/*телефон*/
+@media (max-width: 600px) {
+   
+    .decor-top-left,
+    .decor-tablet-top-left,
+    .decor-bottom-left,
+    .decor-bottom-right,
+    .decor-tablet-bottom {
+        display: none;
+    }
+    
+    
+    .decor-top-right {
+        display: block;
+        top: -50px;
+        left: 70%;
+        transform: translateX(-50%);
+        right: auto;
+        width: 450px;
+    }
+    
+   #loginHeader{
+        padding-top: 150px;
+    }
+
+    .decor-phone-bottom {
+        display: block;
+        position: fixed;
+        width: 200px;
+        bottom: 0px;
+        left:70px;
+    }
+    
+    #loginHeader p {
+        font-size: 32px;
+        margin: 20px;
+    }
+    
+    #loginHeader img {
+        width: 45vw;
+    }
+    
+    #loginBg input {
+        width: 250px;
+        height: 40px;
+        font-size: 16px;
+        padding-top: 6px;
+    }
+    
+    #loginBg label {
+        font-size: 16px;
+    }
+    
+    #loginBg button {
+        font-size: 18px;
+        padding: 8px 40px;
+    }
+}

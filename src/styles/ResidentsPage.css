@@ -1,0 +1,113 @@
+#pages {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
+#pages ul {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    margin-top: 1%;
+    padding: 0;
+}
+
+#pages li {
+    list-style-type: none;
+    margin-inline: 5px;
+    font-family: "AV Fontimer Bold";
+    color: #01524B;
+    cursor: pointer;
+}
+
+#pages .num {
+    background-color: #C2DDD9;
+    padding-inline: 10px;
+    padding-block: 2px;
+    padding-top: 4px;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+#pages .active {
+    background-color: #01524B;
+    color: #FFFFFF;
+}
+
+#pages .disabledPage {
+    display: none;
+}
+
+#groupName {
+    text-align: center;
+    background-color: #D5F4FF;
+    width: fit-content;
+    margin-inline: auto;
+    padding: 11px 32px 8px 32px;
+    font-size: 20px;
+    font-family: "AV Fontimer Regular";
+    border-radius: 50px;
+}
+
+@media (max-width: 800px) {
+    #groupName {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 440px) {
+    #groupName {
+        font-size: 16px;
+        padding: 8px 25px 6px 25px;
+    }
+}
+
+#goBack {
+    text-decoration: none;
+    margin-left: 40px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+@media (max-width: 950px) {
+    #goBack {
+        margin-left: 12px;
+    }
+}
+
+@media (max-width: 855px) {
+    #goBack {
+        margin-left: 20px;
+    }
+}
+
+.arrow {
+    border: solid #EE6C4D;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 7px;
+    transform: rotate(135deg);
+    height: fit-content;
+}
+
+#goBack p {
+    margin: 0;
+    padding: 0;
+    padding-top: 3px;
+    font-size: 16px;
+    font-family: "AV Fontimer Regular";
+    color: #1C1A1C;
+}
+
+@media (max-width: 800px) {
+    #goBack p{
+        font-size: 18px;
+    }
+}
+
+
+

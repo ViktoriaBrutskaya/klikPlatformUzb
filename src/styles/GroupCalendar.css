@@ -1,0 +1,154 @@
+body {
+    max-height: 100svh;
+    overflow: hidden;
+}
+
+#calendar {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    margin-top: 10px;
+    padding-inline: 40px;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    /* z-index: -2; */
+}
+
+@media (max-width: 950px) {
+    #calendar {
+        padding-inline: 12px;
+    }
+}
+
+@media (max-width: 800px) {
+    #calendar {
+        display: none;
+    }
+}
+
+#calendar .dayCard {
+    background: rgb(255, 190, 228, 20%);
+    width: 14%;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-height: 72svh;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    padding-bottom: 5px;
+}
+
+@media (max-width: 1150px) {
+    #calendar .dayCard {
+        width: 16%;
+    }
+}
+
+#calendar .dayCard h3 {
+    background-color: #FFBEE4;
+    text-align: center;
+    border-radius: 10px;
+    margin: 0;
+    padding-block: 5px;
+    padding-top: 6px;
+    width: 100%;
+    font-family: "AV Fontimer Bold";
+}
+
+#calendar .dayCard .info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FAFFDB;
+    width: 90%;
+    height: fit-content;
+    justify-content: space-between;
+    margin-top: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.35);
+}
+
+#calendar .dayCard .info p {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    font-size: 13px;
+    font-family: "AV Fontimer Regular";
+}
+
+#calendar .dayCard .info .groupName {
+    padding: 10px;
+    border-radius: 10px;
+    margin: 0;
+    font-family: "AV Fontimer Bold";
+    font-size: 16px;
+    background-color: #D5F4FF;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#calendar .dayCard .info section {
+    margin-block: 9px;
+    margin-top: 10px;
+}
+
+
+#calendar .dayCard .info button {
+    background-color: #1B645A;
+    border-radius: 50px;
+    border: none;
+    color: #FAFFDB;
+    font-size: 14px;
+    font-family: "AV Fontimer Bold";
+    padding: 4px;
+    padding-top: 6px;
+    padding-inline: 15px;
+    margin-bottom: 9px;
+    cursor: pointer;
+}
+
+#calendarMobile {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+@media (max-width: 800px) {
+    #calendarMobile {
+        display: flex;
+    }
+}
+
+#calendarMobile .dayCard {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 440px) {
+    #calendarMobile .dayCard {
+        margin-bottom: 12px;
+    }
+}
+
+#calendarMobile .dayCard h3 {
+    text-align: center;
+    background-color: #FFBEE4;
+    border-radius: 10px;
+    margin: 0;
+    padding-block: 5px;
+    padding-top: 7px;
+    margin-inline: 20px;
+    font-family: "AV Fontimer Bold";
+}
+
+@media (max-width: 440px) {
+    #calendarMobile .dayCard h3 {
+        font-size: 18px;
+    }
+}

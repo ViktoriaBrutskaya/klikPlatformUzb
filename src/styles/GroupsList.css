@@ -1,0 +1,173 @@
+#GroupsList {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-15px);
+    box-sizing: border-box;
+
+    transition:
+        max-height 0.6s ease,
+        opacity 0.5s ease,
+        transform 0.6s ease;
+}
+
+@media (max-width: 440px) {
+    #GroupsList {
+        padding-inline: 15px;
+    }
+}
+
+#GroupsList.open {
+    max-height: 1000px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#groupTableHeader, #groupsTable > table {
+    width: 100%;
+    box-sizing: border-box;
+    border-collapse: separate;
+    border-spacing: 20px 10px;
+    table-layout: fixed;
+}
+
+@media (max-width: 440px) {
+    #groupTableHeader, #groupsTable > table {
+        border-spacing: 5px 7px;
+    }
+}
+
+#groupTableHeader .tdGroupName,  #groupsTable .tdGroupName {
+    width: 40%;
+    text-align: left;
+    padding-inline: 20px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 440px) {
+    #groupTableHeader .tdGroupName,  #groupsTable .tdGroupName {
+        width: 35%;
+        padding-inline: 10px;
+    }
+}
+
+#groupTableHeader .tdWritten, #groupTableHeader .tdVerified {
+    width: 25%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+@media (max-width: 440px) {
+    #groupTableHeader .tdWritten, #groupTableHeader .tdVerified {
+        width: 20%;
+    }
+}
+
+#groupTableHeader .tdEmpty {
+    background: none;
+}
+
+@media (max-width: 440px) {
+    #groupTableHeader .tdEmpty {
+        display: none;
+    }
+}
+
+
+#groupTableHeader th {
+    background-color: #D5F4FF;
+    border-radius: 10px;
+    font-size: 18px;
+    font-family: "AV Fontimer Bold";
+    padding-block: 8px;
+    padding-top: 10px;
+}
+
+@media (max-width: 440px) {
+    #groupTableHeader th {
+        font-size: 15.5px;
+        padding-block: 7px;
+    }
+}
+
+#groupsTable {
+    max-height: 21svh;
+    min-height: 2svh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+}
+
+#groupsTable tbody tr {
+    background-color: #e2ef7e58;
+    cursor: pointer;
+}
+
+#groupsTable tbody td {
+    box-shadow:  #e2ef7e58 -20px 0px 0;
+    padding-block: 6px;
+    padding-top: 9px;
+    font-size: 18px;
+    font-family: "AV Fontimer Regular";
+    vertical-align: middle;
+}
+
+@media (max-width: 440px) {
+    #groupsTable tbody td {
+        font-size: 16px;
+        box-shadow:  #e2ef7e58 -5px 0px 0;
+        padding-block: 3px;
+        padding-top: 7px;
+    }
+}
+
+#groupsTable .tdEmpty {
+    box-shadow:  #e2ef7e58 -25px 0px 0;
+}
+
+@media (max-width: 440px) {
+    #groupsTable .tdEmpty {
+        display: none;
+    }
+}
+
+#groupsTable .tdWritten, .tdVerified {
+    width: 25%;
+    text-align: center;
+}
+
+@media (max-width: 440px) {
+    #groupsTable .tdWritten, #groupsTable .tdVerified {
+        width: 20%;
+    }
+}
+
+@media (max-width: 440px) {
+    #groupsTable .tdWritten {
+        box-shadow:  #e2ef7e58 -15px 0px 0;
+    }
+}
+
+#groupsTable tbody .tdGroupName {
+    background-color: #E2EF7E;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+#groupsTable tbody td:last-child {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+#GroupsList #notFound {
+    margin: 0;
+    padding: 0;
+    padding-right: 15px;
+    width: 100%;
+    text-align: center;
+    font-family: "AV Fontimer SemiBold";
+    font-size: 16px;
+    position: absolute;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,427 @@
+#switches {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: space-between;
+    padding-inline: 40px;
+    box-sizing: border-box;
+    margin-block: 20px;
+}
+
+@media (max-width: 950px) {
+    #switches {
+        padding-inline: 12px;
+    }
+}
+
+@media (max-width: 855px) {
+    #switches {
+        padding-inline: 20px;
+    }
+}
+
+#switches #goBack {
+    padding: 0;
+    margin: 0;
+    margin-left: 5px;
+}
+
+@media (max-width: 440px) {
+    #switches #goBack {
+        max-width: 30%;
+    }
+}
+
+#switches nav {
+    width: fit-content;
+    background-color: #FAFFDB;
+    border-radius: 40px;
+    border: #01524B solid 2px;
+    font-family: "AV Fontimer Regular";
+    width: 15%;
+}
+
+@media (max-width: 1050px) {
+    #switches nav {
+        width: 20%;
+    }
+}
+
+@media (max-width: 800px) {
+    #switches nav {
+        width: 25%;
+    }
+}
+
+@media (max-width: 440px) {
+    #switches nav {
+        width: 48%;
+    }
+}
+
+#switches nav ul {
+    position: relative;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    color: #01524B;
+    box-sizing: border-box;
+}
+
+@media (max-width: 1050px) {
+    #switches nav ul {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 800px) {
+    #switches nav ul {
+        font-size: 19px;
+    }
+}
+
+#switches nav li {
+    width: 50%;
+    box-sizing: border-box;
+    list-style: none;
+    padding-block: 6px;
+    padding-top: 8px;
+    text-align: center;
+    border-radius: 40px;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    transition: color 0.3s ease;
+}
+
+@media (max-width: 1050px) {
+    #switches nav li {
+        padding-block: 5px;
+        padding-top: 7px;
+    }
+}
+
+#switches nav li.activeFilter {
+    color: #FFFFFF;
+}
+
+.filterSlider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 50%;
+    background-color: #EE6C4D;
+    outline: #EE6C4D solid 3px;
+    outline-offset: -0.3px;
+    border-radius: 40px;
+    transition: transform 0.3s ease;
+    transform: translateX(100%);
+    z-index: 1;
+}
+
+#mainInfo {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 50px;
+    justify-content: space-between;
+    padding-inline: 40px;
+    box-sizing: border-box;
+    padding-bottom: 15px;
+}
+
+@media (max-width: 950px) {
+    #mainInfo {
+        padding-inline: 12px;
+    }
+}
+
+@media (max-width: 855px) {
+    #mainInfo {
+        padding-inline: 20px;
+    }
+}
+
+@media (max-width: 800px) {
+    #mainInfo {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 440px) {
+    #mainInfo {
+        margin-top: 25px;
+    }
+}
+
+#mainInfo #leftSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+#leftSection > button {
+    background-color: #FFBEE4;
+    color: #1C1A1C;
+    border: none;
+    font-family: "AV Fontimer Medium";
+    font-size: 18px;
+    padding-inline: 15px;
+    padding-block: 8px;
+    padding-top: 10px;
+    border-radius: 30px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+@media (max-width: 1050px) {
+    #leftSection > button {
+        font-size: 17px;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 440px) {
+    #leftSection > button {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 400px) {
+    #leftSection > button {
+        font-size: 18px;
+        padding-block: 6px;
+        padding-top: 8px;
+    }
+}
+
+#profileCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FAFFDB;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+    box-sizing: border-box;
+    padding: 25px;
+    height: fit-content;
+    width: 350px;
+}
+
+@media (max-width: 1050px) {
+    #profileCard {
+        padding: 20px;
+        width: 320px;
+    }
+}
+
+@media (max-width: 950px) {
+    #profileCard {
+        padding: 10px;
+        width: 300px;
+    }
+}
+
+@media (max-width: 800px) {
+    #profileCard {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding-inline: 20%;
+        gap: 2px 10px;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 440px) {
+    #profileCard {
+        padding-inline: 5%;
+    }
+}
+
+#profileCard #navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+@media (max-width: 950px) {
+    #profileCard #navigation {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 800px) {
+    #profileCard #navigation {
+        grid-column: 1 / -1;
+        width: auto;
+        box-sizing: border-box;
+        gap: 10%
+    }
+}
+
+@media (max-width: 440px) {
+    #profileCard #navigation {
+        gap: 70%
+    }
+}
+
+#profileCard #navigation > button {
+    background: none;
+    border: none;
+    height: fit-content;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    #profileCard #navigation > button > p {
+        margin: 0;
+    }
+}
+
+#profileCard #navigation img {
+    height: 100px;
+}
+
+@media (max-width: 800px) {
+    #profileCard #navigation img {
+        height: 70px;
+    }
+}
+
+@media (max-width: 440px) {
+    #profileCard #navigation img {
+        display: none;
+    }
+}
+
+#profileCard #navigation p {
+    font-size: 40px;
+    color: #1C1A1C;
+}
+
+@media (max-width: 440px) {
+    #profileCard #navigation p {
+        font-size: 35px;
+    }
+}
+
+#profileCard > p {
+    width: 80%;
+    text-align: center;
+    color: #FFFFFF;
+    font-family: "AV Fontimer SemiBold";
+    box-sizing: border-box;
+    padding-inline: 15px;
+    padding-block: 6px;
+    padding-top: 8px;
+    border-radius: 10px;
+    margin-block: 8px;
+}
+
+@media (max-width: 800px) {
+    #profileCard > p {
+        width: 60%;
+        margin-block: 3px;
+    }
+}
+
+@media (max-width: 440px) {
+    #profileCard > p {
+        width: 95%;
+    }
+}
+
+#profileCard > p:nth-last-of-type(-n+3) {
+    background-color: #01524B;
+    font-size: 16px;
+}
+
+@media (max-width: 800px) {
+    #profileCard > p:nth-last-of-type(-n+3) {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: auto;
+        box-sizing: border-box;
+        padding-block: 10px;
+    }
+}
+
+@media (max-width: 440px) {
+    #profileCard > p:nth-last-of-type(-n+3) {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 400px) {
+    #profileCard > p:nth-last-of-type(-n+3) {
+        font-size: 17px;
+        padding-block: 8px;
+    }
+}
+
+#profileCard > p:nth-last-of-type(-n+2) {
+    background-color: #35A182;
+    padding-block: 8px;
+    padding-top: 10px;
+    font-size: 15px;
+}
+
+@media (max-width: 800px) {
+    #profileCard > p:nth-last-of-type(-n+2) {
+        grid-column: 1;
+        grid-row: 3;
+        width: auto;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 440px) {
+    #profileCard > p:nth-last-of-type(-n+2) {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 400px) {
+    #profileCard > p:nth-last-of-type(-n+2) {
+        font-size: 16px;
+        padding-block: 6px;
+        padding-top: 8px;
+    }
+}
+
+#profileCard > p:nth-last-of-type(-n+1) {
+    background-color: #9FD38A;
+    padding-block: 8px;
+    padding-top: 10px;
+    font-size: 15px;
+}
+
+@media (max-width: 800px) {
+    #profileCard > p:nth-last-of-type(-n+1) {
+        grid-column: 2;
+        grid-row: 3;
+        width: auto;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 440px) {
+    #profileCard > p:nth-last-of-type(-n+1) {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 400px) {
+    #profileCard > p:nth-last-of-type(-n+1) {
+        font-size: 16px;
+        padding-block: 6px;
+        padding-top: 8px;
+    }
+}
